@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment variables — NEVER commit real credentials
+.env
+.env.local
+.env.*.local
+
+# Cypress runtime artefacts (large binary files, not useful in version control)
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Cypress cache (local machine paths, not portable)
+.cache/
