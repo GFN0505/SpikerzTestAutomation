@@ -187,7 +187,6 @@ npm run cy:open
 
 Cypress automatically saves a video of every headless run to `cypress/videos/social-connect.cy.js.mp4`.
 
-Upload the video to Google Drive, Loom, or as an unlisted YouTube video and include the link in your submission.
 
 ---
 
